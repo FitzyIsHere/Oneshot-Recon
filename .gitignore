@@ -1,0 +1,30 @@
+# --- Rahasia & env lokal ---
+.env
+.env.*
+*.key
+*.pem
+*.p12
+config.local.*
+
+# --- Hasil scan / build ---
+out/
+bin/
+dist/
+*.exe
+*.log
+
+# --- Sampah OS & editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Cache Go ---
+go.work
+go.work.sum
+vendor/
+*.test
+*.out
