@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Oneshot-Recon – Copyright (C) 2025 Fitzy <zamawipan@gmail.com>
+# Oneshot-Recon – Copyright (C) 2025 Fitzy
 # Lisensi: GNU GPLv3 – lihat file LICENSE
 
 #!/usr/bin/env bash

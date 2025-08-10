@@ -1,8 +1,10 @@
- A simple recon toolkit for subdomain enumeration, alive host probing, vulnerability scanning, and more.
 
-# Recon Toolkit
+# OneShot-Recon Automation
 
-Recon is a powerful reconnaissance tool designed to automate various tasks in the domain enumeration and vulnerability scanning process.
+One-Shot Recon is a powerful reconnaissance tool designed to automate various tasks in the domain enumeration and vulnerability scanning process.
+
+**One-shot reconnaissance automation:**  
+subdomain discovery → alive probing → vulnerability scan → XSS hunt → endpoint crawl.
 
 ## Features
 
@@ -19,7 +21,13 @@ To set up the Recon toolkit, run the following command:
 ```bash
 chmod +x Setup-Recon.sh
 ./Setup-Recon.sh
+go mod init Recon
+go mod tidy
+go build -ldflags="-s -w" -o Recon Recon.go
 ```
+
+
+
 
 This script will install all necessary dependencies and tools.
 
@@ -28,7 +36,7 @@ This script will install all necessary dependencies and tools.
 To run the Recon toolkit, use the following command:
 
 ```bash
-go run Recon.go -d <target_domain>
+./Recon -d <target_domain>
 ```
 
 Replace `<target_domain>` with the domain you want to target.
